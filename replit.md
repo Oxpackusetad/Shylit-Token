@@ -22,6 +22,9 @@ pnpm workspace monorepo using TypeScript. Each package manages its own dependenc
 artifacts-monorepo/
 ├── artifacts/              # Deployable applications
 │   └── api-server/         # Express API server
+├── contracts/              # Solidity smart contracts
+│   ├── ShylitToken.sol     # ERC-20 token Shylit (SHLIT)
+│   └── README.md           # Panduan deployment kontrak
 ├── lib/                    # Shared libraries
 │   ├── api-spec/           # OpenAPI spec + Orval codegen config
 │   ├── api-client-react/   # Generated React Query hooks
@@ -34,6 +37,15 @@ artifacts-monorepo/
 ├── tsconfig.json           # Root TS project references
 └── package.json            # Root package with hoisted devDeps
 ```
+
+## Smart Contracts
+
+### `contracts/ShylitToken.sol`
+
+ERC-20 token **Shylit (SHLIT)** dibangun dengan OpenZeppelin ^5.x.
+- Total Supply: 1 Miliar SHLIT
+- Fitur: Burnable, Pausable, Ownable, Permit (EIP-2612)
+- Deploy menggunakan Hardhat (lihat `contracts/README.md`)
 
 ## TypeScript & Composite Projects
 
